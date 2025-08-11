@@ -1,0 +1,97 @@
+
+> aws-infra-frontend@0.1.0 start
+> react-scripts start
+
+(node:1175754) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1175754) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+Starting the development server...
+
+Failed to compile.
+
+Attempted import error: 'api' is not exported from '../services/api' (imported as 'api').
+WARNING in [eslint] 
+src/components/CreateInfraModal.tsx
+  Line 38:10:  'credentialsVerified' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+ERROR in ./src/components/CreateInfraModal.tsx 75:12-20
+export 'api' (imported as 'api') was not found in '../services/api' (possible exports: authService, default, infrastructureService)
+
+ERROR in ./src/components/CreateInfraModal.tsx 76:36-43
+export 'api' (imported as 'api') was not found in '../services/api' (possible exports: authService, default, infrastructureService)
+
+ERROR in ./src/components/CreateInfraModal.tsx 99:29-36
+export 'api' (imported as 'api') was not found in '../services/api' (possible exports: authService, default, infrastructureService)
+
+ERROR in ./src/components/CreateInfraModal.tsx 116:31-39
+export 'api' (imported as 'api') was not found in '../services/api' (possible exports: authService, default, infrastructureService)
+
+ERROR in ./src/components/CreateInfraModal.tsx 136:12-20
+export 'api' (imported as 'api') was not found in '../services/api' (possible exports: authService, default, infrastructureService)
+
+webpack compiled with 5 errors and 1 warning
+ERROR in src/components/CreateInfraModal.tsx:3:10
+TS2614: Module '"../services/api"' has no exported member 'api'. Did you mean to use 'import api from "../services/api"' instead?
+    1 | import React, { useState, useEffect } from 'react';
+    2 | import { X, Cloud, Server, DollarSign, Key, AlertCircle } from 'lucide-react';
+  > 3 | import { api } from '../services/api';
+      |          ^^^
+    4 |
+    5 | interface CreateInfraModalProps {
+    6 |   isOpen: boolean;
+
+ERROR in src/components/MainApp.tsx:118:10
+TS2741: Property 'isOpen' is missing in type '{ onClose: () => void; onSuccess: () => void; }' but required in type 'CreateInfraModalProps'.
+    116 |       
+    117 |       {showCreateModal && (
+  > 118 |         <CreateInfraModal
+        |          ^^^^^^^^^^^^^^^^
+    119 |           onClose={handleModalClose}
+    120 |           onSuccess={handleModalSuccess}
+    121 |         />
+
+Compiling...
+Failed to compile.
+
+Attempted import error: 'api' is not exported from '../services/api' (imported as 'api').
+WARNING in [eslint] 
+src/components/CreateInfraModal.tsx
+  Line 38:10:  'credentialsVerified' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+ERROR in ./src/components/CreateInfraModal.tsx 75:12-20
+export 'api' (imported as 'api') was not found in '../services/api' (possible exports: authService, default, infrastructureService)
+
+ERROR in ./src/components/CreateInfraModal.tsx 76:36-43
+export 'api' (imported as 'api') was not found in '../services/api' (possible exports: authService, default, infrastructureService)
+
+ERROR in ./src/components/CreateInfraModal.tsx 99:29-36
+export 'api' (imported as 'api') was not found in '../services/api' (possible exports: authService, default, infrastructureService)
+
+ERROR in ./src/components/CreateInfraModal.tsx 116:31-39
+export 'api' (imported as 'api') was not found in '../services/api' (possible exports: authService, default, infrastructureService)
+
+ERROR in ./src/components/CreateInfraModal.tsx 136:12-20
+export 'api' (imported as 'api') was not found in '../services/api' (possible exports: authService, default, infrastructureService)
+
+webpack compiled with 5 errors and 1 warning
+ERROR in src/components/CreateInfraModal.tsx:3:10
+TS2614: Module '"../services/api"' has no exported member 'api'. Did you mean to use 'import api from "../services/api"' instead?
+    1 | import React, { useState, useEffect } from 'react';
+    2 | import { X, Cloud, Server, DollarSign, Key, AlertCircle } from 'lucide-react';
+  > 3 | import { api } from '../services/api';
+      |          ^^^
+    4 |
+    5 | interface CreateInfraModalProps {
+    6 |   isOpen: boolean;
+
+ERROR in src/components/MainApp.tsx:118:10
+TS2741: Property 'isOpen' is missing in type '{ onClose: () => void; onSuccess: () => void; }' but required in type 'CreateInfraModalProps'.
+    116 |       
+    117 |       {showCreateModal && (
+  > 118 |         <CreateInfraModal
+        |          ^^^^^^^^^^^^^^^^
+    119 |           onClose={handleModalClose}
+    120 |           onSuccess={handleModalSuccess}
+    121 |         />
+
+The build failed because the process exited too early. This probably means the system ran out of memory or someone called `kill -9` on the process.
